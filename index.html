@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Professor John Ogbor - Homepage</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #e8f5e9; color: #333; }
+    header { background: #2e7d32; color: white; padding: 20px; text-align: center; }
+    nav { background: #1b5e20; padding: 10px; text-align: center; }
+    nav a { color: white; margin: 0 15px; text-decoration: none; font-weight: bold; }
+    nav a:hover { text-decoration: underline; }
+    .container { padding: 20px; max-width: 1100px; margin: auto; }
+    .bio { background: white; padding: 20px; border-radius: 10px; margin-bottom: 30px; display: flex; align-items: center; box-shadow: 0 2px 6px rgba(0,0,0,0.15); }
+    .bio img { width: 150px; height: 150px; border-radius: 50%; margin-right: 20px; object-fit: cover; border: 3px solid #2e7d32; }
+    .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 20px; margin-bottom: 40px; }
+    .card { background: white; border-radius: 10px; box-shadow: 0 3px 8px rgba(0,0,0,0.1); overflow: hidden; text-align: center; transition: transform 0.2s; }
+    .card:hover { transform: translateY(-5px); }
+    .card img { width: 100%; height: 250px; object-fit: cover; }
+    .card h3 { color: #2e7d32; margin: 10px 0; }
+    video { width: 100%; border-radius: 10px; margin: 20px 0; }
+    .interact { margin-top: 10px; }
+    .btn { background: #2e7d32; color: white; border: none; padding: 8px 12px; border-radius: 5px; cursor: pointer; margin-right: 10px; }
+    .btn:hover { background: #1b5e20; }
+    .comments { margin-top: 15px; }
+    .comments textarea { width: 100%; padding: 10px; border-radius: 5px; border: 1px solid #ccc; }
+    footer { background: #1b5e20; color: white; padding: 15px; text-align: center; margin-top: 30px; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Professor John Ogbor</h1>
+  <p>Official Homepage</p>
+</header>
+
+<nav>
+  <a href="homepage.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="books.html">Books</a>
+  <a href="payment.html">Payment</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+<div class="container">
+
+  <!-- Bio -->
+  <div class="bio">
+    <img src="img4.jpg" alt="Prof. John Ogbor">
+    <div>
+      <h2>Prof. John Ogbor</h2>
+      <p>Professor John Ogbor is a renowned scholar, writer, and thought leader in management and business studies. His works have influenced generations of students and researchers worldwide.</p>
+    </div>
+  </div>
+
+  <!-- Book Covers -->
+  <h2 style="color:#1b5e20;">Books & Publications</h2>
+  <div class="gallery">
+    <a href="books.html#book1" class="card">
+      <img src="img1.jpg" alt="Book 1">
+      <h3>Introduction to Business</h3>
+    </a>
+    <a href="books.html#book2" class="card">
+      <img src="img2.jpg" alt="Book 2">
+      <h3>Advanced Management</h3>
+    </a>
+    <a href="books.html#book3" class="card">
+      <img src="img3.jpg" alt="Book 3">
+      <h3>Leadership in Practice</h3>
+    </a>
+  </div>
+
+  <!-- Video -->
+  <h2 style="color:#1b5e20;">Author’s Talk</h2>
+  <video controls>
+    <source src="video.mp4" type="video/mp4">
+    Your browser does not support video.
+  </video>
+  <div class="interact">
+    <button class="btn">👍 Like</button>
+    <button class="btn">💬 Comment</button>
+  </div>
+  <div class="comments">
+    <textarea placeholder="Write a comment..."></textarea>
+  </div>
+
+</div>
+
+<footer>
+  &copy; 2025 Professor John Ogbor. All rights reserved.
+</footer>
+
+</body>
+</html>
